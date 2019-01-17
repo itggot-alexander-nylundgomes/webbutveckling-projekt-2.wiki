@@ -1,4 +1,11 @@
-Welcome to the webbutveckling-projekt-2 wiki!
+01-17
+Vad gjorde du?
+Fixade till low to high i filteret, misslyckades brutalt med allt annat.
+Vad hade jag för problem?
+Min skitiga kunskap inom jaascript wallah sadface
+
+Vad ska jag göra nästa gång?
+Be david om hjälp med javascript, få till high to low.
 01-10
 Vad gjorde du?
 Jag lade in bilder i produktsrutorna för att få en ungefärlig syn på hur det senare kommer se ut. Jag utvecklade även filter listan och fick till layouten på den på ett bra sätt. Behöver dock finslipa positionen av "Filter" texten på den oaktiverade menyn lite mer. Fixade till bilderna lite på de båda sidorna, dock behöver jag ändra framside bilden på shopping sidan mer och ändra den till en css-bakgrundsbild istället för en style-bild.
