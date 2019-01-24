@@ -1,6 +1,17 @@
+01-24
+Vad gjorde du?
+Löste filter menyn så den funkar bra nu. Hela mobilversionen är färdig nu, kanske kommer göra någon design förändring här och där lite senare om tiden finns.
+
+Vad hade jag för problem?
+Att lista ut ett sätt så både low2high och high2low fungerade på sidan med varandra.
+
+Vad ska jag göra nästa gång?
+Omvandla hemsidan så att den fungerar för datorn också.
+
 01-17
 Vad gjorde du?
 Fixade till low to high i filteret, misslyckades brutalt med allt annat.
+
 Vad hade jag för problem?
 Min skitiga kunskap inom jaascript wallah sadface
 
